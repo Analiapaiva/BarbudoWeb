@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbudo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+</head>
+<body>
+    <header>
+        <div class="menu-container">
+            <img class="logo-1" src="Imag/logo-removebg-preview.png" alt="Logo Barb">
+            <input type="checkbox" id="menu"/>
+            <label for="menu">
+                <img src="Imag/menu.png" alt="menu" class="menu-icono">
+            </label>
+            <nav class="navbar">
+                <div class="menu-1">
+                    <ul>
+                        <li><a href="#">Inicio</a></li>
+                        <li><a href="#">Servicios</a></li>
+                        <li><a href="#">Productos</a></li>
+                        <li><a href="#">Contacto</a></li>
+                    </ul>
+                </div>
+                <img class="logo-2" src="Imag/logo-removebg-preview.png" alt="Logo Barb">
+                <div class="menu-2">
+                    <ul>
+                        <li><a href="#">Horario</a></li>
+                    </ul>
+                    <div class="socials">
+                        <a href="#">
+                            <div class="social">
+                                <img src="Imag/s1.svg" alt="">
+                            </div>
+                        </a>
+                        <a href="#">
+                            <div class="social">
+                                <img src="Imag/s2.svg" alt="">
+                            </div>
+                        </a>
+                        <a href="#">
+                            <div class="social">
+                                <img src="Imag/s3.svg" alt="">
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </nav>
+        </div>
+        <div class="header-content container">
+            <div class="swiper mySwiper-1">
+                <div class= "swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="slider">
+                            <div class="slider-txt">
+                                <h1>Hamburguesa</h1>
+                                <p>Disfruta de nuestra deliciosa hamburguesa con ingredientes frescos y de la mejor calidad.</p>
+                                <div class="btn">
+                                    <a href="#" class="btn-1">Comprar</a>
+                                    <a href="#" class="btn-1">Menu</a>
+                                </div>
+                            </div>
+                            <div class="slider-img">
+                                <img src="Imag/food1.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="slider">
+                            <div class="slider-txt">
+                                <h1>Lomito</h1>
+                                <p>Prueba nuestro exquisito lomito, preparado con carne tierna y aderezos únicos.</p>
+                                <div class="btn">
+                                    <a href="#" class="btn-1">Comprar</a>
+                                    <a href="#" class="btn-1">Menu</a>
+                                </div>
+                            </div>
+                            <div class="slider-img">
+                                <img src="Imag/food2.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="slider">
+                            <div class="slider-txt">
+                                <h1>Hamburguesa Americana</h1>
+                                <p>Una clásica hamburguesa americana con todo el sabor que te encanta.</p>
+                                <div class="btn">
+                                    <a href="#" class="btn-1">Comprar</a>
+                                    <a href="#" class="btn-1">Menu</a>
+                                </div>
+                            </div>
+                            <div class="slider-img">
+                                <img src="Imag/food3.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </header>
+    <main class="products">
+        <div class="tabs container">
+            <input type="radio" name="tabs" id="tab1" checked="checked" class="tabInput" value="1">
+            <label for="tab1">Hamburguesa</label>
+            <div class="tab">
+                <div class="swiper mySwiper-2" id="swiper1">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="product">
+                                <div class="product-img">
+                                    <h4>Nuevo</h4>
+                                    <img src="Imag/food1.png" alt="">
+                                </div>
+                                <div class="product-txt">
+                                    <h4>Producto</h4>
+                                    <p> Calidad premiun </p>
+                                    <span class="price">$12.00</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="product">
+                                <div class="product-img">
+                                    <h4>Nuevo</h4>
+                                    <img src="Imag/food2.png" alt="">
+                                </div>
+                                <div class="product-txt">
+                                    <h4>Hamburguesa Doble </h4>
+                                    <p> Doble carne, doble sabor </p>
+                                    <span class="price">$12.00</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="product">
+                                <div class="product-img">
+                                    <h4>Nuevo</h4>
+                                    <img src="Imag/food3.png" alt="">
+                                </div>
+                                <div class="product-txt">
+                                    <h4>Hamburguesa BBQ</h4>
+                                    <p> Con salsa barbacoa casera </p>
+                                    <span class="price">$12.00</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div>
+                </div>
+            </div>
+    
+            <input type="radio" name="tabs" id="tab2" checked class="tabInput" value="2">
+            <label for="tab2">Lomitos</label>
+            <div class="tab">
+                <div class="swiper mySwiper-2" id="swiper2">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="product">
+                                <div class="product-img">
+                                    <h4>Nuevo</h4>
+                                    <img src="Imag/food4.png" alt="">
+                                </div>
+                                <div class="product-txt">
+                                    <h4>Producto</h4>
+                                    <p> Calidad premiun </p>
+                                    <span class="price">$12.00</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="product">
+                                <div class="product-img">
+                                    <h4>Nuevo</h4>
+                                    <img src="Imag/food5.png" alt="">
+                                </div>
+                                <div class="product-txt">
+                                    <h4>Producto</h4>
+                                    <p> Calidad premiun </p>
+                                    <span class="price">$12.00</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="product">
+                                <div class="product-img">
+                                    <h4>Nuevo</h4>
+                                    <img src="Imag/food6.png" alt="">
+                                </div>
+                                <div class="product-txt">
+                                    <h4>Producto</h4>
+                                    <p> Calidad premiun </p>
+                                    <span class="price">$12.00</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div>
+                </div>
+            </div>
+    
+    
+            <input type="radio" name="tabs" id="tab3" checked="checked" class="tabInput" value="3">
+            <label for="tab3">Variedad</label>
+            <div class="tab">
+                <div class="swiper mySwiper-2" id="swiper2">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="product">
+                                <div class="product-img">
+                                    <h4>Nuevo</h4>
+                                    <img src="Imag/food7.png" alt="">
+                                </div>
+                                <div class="product-txt">
+                                    <h4>Producto</h4>
+                                    <p> Calidad premiun </p>
+                                    <span class="price">$12.00</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="product">
+                                <div class="product-img">
+                                    <h4>Nuevo</h4>
+                                    <img src="Imag/food8.png" alt="">
+                                </div>
+                                <div class="product-txt">
+                                    <h4>Producto</h4>
+                                    <p> Calidad premiun </p>
+                                    <span class="price">$12.00</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="product">
+                                <div class="product-img">
+                                    <h4>Nuevo</h4>
+                                    <img src="Imag/food9.png" alt="">
+                                </div>
+                                <div class="product-txt">
+                                    <h4>Producto</h4>
+                                    <p> Calidad premiun </p>
+                                    <span class="price">$12.00</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div>
+                </div>
+            </div>
+        </div> 
+    </main>
+        <section class="info container">
+            <div class="info-img">
+                <img src="Imag/info.png" alt="">
+            </div>
+            <div class="info-txt">
+                <h2>Informacion</h2>
+                <p>Descubre nuestra pasión por la buena comida y un ambiente acogedor. Utilizamos ingredientes frescos y recetas originales para ofrecerte una experiencia única.</p>
+                <a href="#" class="btn-2">Mas Informacion</a>
+            </div>
+        </section>
+
+        <section class="horario">
+            <div class="horario-info container">
+                <h2>Horario</h2>
+                <div class="horario-txt">
+                    <div class="txt">
+                        <h4>Direccion</h4>
+                        <p>Capitán Miranda- Itapúa</p>
+                        <p>A pasitos de La Municipalidad de Cap</p>
+                    </div>
+                    <div class="txt">
+                        <h4>Horario</h4>
+                        <p>Lunes a Viernes : 9 am -8pm</p>
+                        <p>Sabado y Domingo : 10 am - 6pm</p>
+                    </div>
+                    <div class="txt">
+                        <h4>Telefono</h4>
+                        <p>0992 524025</p>
+                    </div>
+                    <div class="txt">
+                        <h4>Redes Sociales</h4>
+                        <div class="socials">
+                            <a href="#">
+                                <div class="social">
+                                    <img src="Imag/s1.svg" alt="">
+                                </div>
+                            </a>
+                            <a href="#">
+                                <div class="social">
+                                    <img src="Imag/s2.svg" alt="">
+                                </div>
+                            </a>
+                            <a href="#">
+                                <div class="social">
+                                    <img src="Imag/s3.svg" alt="">
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section>
+            <iframe class="map" src="//www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1774.0141652738782!2d-55.80462065390822!3d-27.218269514691887!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9457ecf5aec336c7%3A0xf338e1dacfeffeed!2sQ5JW%2B84G%2C%20Capit%C3%A1n%20Miranda%20070501!5e0!3m2!1ses!2spy!4v1743506975188!5m2!1ses!2spy" width="100%" height="500" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </section>
+        <footer class="footer-section">
+            <div class="container footer-content">
+                <a href="/" class="logo-link">
+                    <img class="logo logo-footer" src="Imag/logo-removebg-preview.png" alt="Logo Barbudo">
+                </a>
+                <div class="footer-links">
+                    <div class="contact-column">
+                        <h4>Contacto</h4>
+                        <div class="contact-icons">
+                            <a href="https://wa.me/TUNUMERODETELEFONO" target="_blank" aria-label="WhatsApp">
+                                <img src="Imag/ICONOW.jpeg" alt="WhatsApp" class="social">
+                            </a>
+                            <a href="tel:+TUNUMERODETELEFONO" aria-label="Teléfono">
+                                <img src="Imag/CEL.png" alt="Teléfono" class="social">
+                            </a>
+                        </div>
+                    </div>
+                    <div class="social-column">
+                        <h4>Redes Sociales</h4>
+                        <div class="social-links">
+                            <a href="#" aria-label="Facebook"><img src="Imag/s1.svg" alt="Facebook"></a>
+                            <a href="#" aria-label="Instagram"><img src="Imag/s3.svg" alt="Instagram"></a>
+                        </div>
+                    </div>
+                    <div class="rating-column">
+                        <h4>Calificación</h4>
+                        <div class="rating-stars" aria-label="Calificación de 5 estrellas">
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="copyright">
+                    <p>© 2025 Barbudo. Todos los derechos reservados.</p>
+                </div>
+            </div>
+        </footer>
+    
+
+        <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+        <script src="script.js"></script>
+</body>
+</html>
